@@ -1,9 +1,9 @@
 import { NavLink } from "react-router-dom";
-import '..//UI/Headers.css'
+import '..//UI/Header.css'
 import '..//..//App.css'
 import logo from '../../assets/logo.jpg';
 
-export const Headers = () => {
+export const Header = () => {
   return (
     <>
       <header className="header-container">
@@ -22,17 +22,17 @@ export const Headers = () => {
               </li>
               <li className="nav-item">
                 <NavLink to="/about" activeClassName="active-link">
-                  About
-                </NavLink>
-              </li>
-              <li className="nav-item">
-                <NavLink to="/contact" activeClassName="active-link">
-                  Contact
+                  About Us
                 </NavLink>
               </li>
               <li className="nav-item">
                 <NavLink to="/services" activeClassName="active-link">
                   Services
+                </NavLink>
+              </li>
+              <li className="nav-item">
+                <NavLink to="/contact" activeClassName="active-link">
+                  Contact
                 </NavLink>
               </li>
             </ul>

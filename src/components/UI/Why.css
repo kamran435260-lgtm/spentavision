@@ -1,0 +1,125 @@
+.why-section {
+  padding: 60px 20px;
+  background-color: #f5faff;
+  text-align: center;
+}
+
+.why-title {
+  font-size: 2.2rem;
+  color: #004080;
+  margin-bottom: 40px;
+  font-weight: 700;
+}
+
+.why-carousel {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  gap: 24px;
+  padding-bottom: 10px;
+  -webkit-overflow-scrolling: touch;
+  padding-left: 10px;
+}
+
+.why-card {
+  flex: 0 0 280px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  scroll-snap-align: start;
+  transition: transform 0.3s ease;
+}
+
+.why-card:hover {
+  transform: translateY(-6px);
+}
+
+.why-icon {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  margin-bottom: 16px;
+}
+
+.why-text {
+  font-size: 1rem;
+  color: #333;
+  line-height: 1.5;
+}
+
+
+
+
+
+/* 
+WhyChooseSpentaVision.css
+
+.whyspenta-section {
+  background: #fafaff;
+  padding: 48px 0 36px;
+  text-align: center;
+}
+
+.whyspenta-title {
+  color: #5126d2;
+  font-size: 2em;
+  font-weight: bold;
+  margin-bottom: 8px;
+  letter-spacing: 0.01em;
+}
+
+.whyspenta-description {
+  color: #57577b;
+  font-size: 1.03em;
+  margin-bottom: 36px;
+  letter-spacing: 0.01em;
+}
+
+.whyspenta-features {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.whyspenta-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 14px rgba(110, 114, 211, 0.07);
+  width: 320px;
+  padding: 32px 20px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.whyspenta-icon {
+  font-size: 2.3em;
+  color: #ffab04;
+  margin-bottom: 18px;
+}
+
+.whyspenta-card-title {
+  font-size: 1.18em;
+  font-weight: 600;
+  color: #262347;
+  margin-bottom: 8px;
+}
+
+.whyspenta-card-description {
+  font-size: 1em;
+  color: #54507d;
+}
+
+@media (max-width: 900px) {
+  .whyspenta-features {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .whyspenta-card {
+    width: 90vw;
+    margin: 0 auto;
+  }
+} */
