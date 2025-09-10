@@ -1,0 +1,84 @@
+/* ===== Header Container ===== */
+.header-container {
+  width: 100%;
+  background-color: #004080;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* ===== Wrapper (Layout) ===== */
+.header-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ===== Logo Styling ===== */
+.logo img {
+  height: 60px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* ===== Navigation Menu ===== */
+.nav-menu {
+  display: flex;
+}
+
+.nav-list {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-item {
+  margin-left: 40px;
+  margin-right: 40px;
+}
+
+.nav-item a {
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  padding: 8px 12px;
+  transition: color 0.3s ease;
+}
+
+/* ===== Active Link ===== */
+.active-link {
+  color: #0074D9; /* Highlight color */
+  font-weight: bold;
+}
+
+.nav-item a:hover {
+  color: #228B22;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+  .header-wrapper {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-menu {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .nav-item {
+    margin: 10px 0;
+  }
+}
