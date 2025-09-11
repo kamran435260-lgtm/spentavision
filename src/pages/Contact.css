@@ -1,0 +1,125 @@
+.contact-section {
+  padding: 80px 20px;
+  background-color: #f0f4f8;
+  font-family: 'Segoe UI', sans-serif;
+  color: #222;
+}
+
+.contact-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: #FAFAFA;
+  padding: 50px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.contact-title {
+  font-size: 32px;
+  text-align: center;
+  color: #004080;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.contact-subtext {
+  text-align: center;
+  color: #333;
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+
+.contact-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+}
+
+.contact-form {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 14px 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  background-color: #fefefe;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #004aad;
+  outline: none;
+  background-color: #fff;
+}
+
+.contact-button {
+  background-color: #004080;
+  color: #fff;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.contact-button:hover {
+  background-color: #228B22;
+}
+
+.contact-details {
+  flex: 1;
+  min-width: 280px;
+  font-size: 15px;
+}
+
+.contact-details h3 {
+  color: #004080;
+  margin-bottom: 20px;
+  font-size: 20px;
+  border-bottom: 2px solid #004080;
+  padding-bottom: 6px;
+}
+
+.detail-item {
+  margin-bottom: 20px;
+}
+
+.detail-item strong {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #222;
+}
+
+.detail-item p,
+.detail-item a {
+  margin: 0;
+  color: #333;
+  text-decoration: none;
+}
+
+.detail-item a:hover {
+  color: #228B22;
+  text-decoration: underline;
+}
+
+@media screen and (max-width: 768px) {
+  .contact-content {
+    flex-direction: column;
+  }
+
+  .contact-wrapper {
+    padding: 30px 20px;
+  }
+}

@@ -1,89 +1,85 @@
-import React from 'react';
-import '../App.css';
+import React, { useState } from "react";
+import "../pages/Contact.css";
 
 export const Contact = () => {
+  const [formData, setFormData] = useState({
+    name: "",
+    email: "",
+    message: "",
+  });
+
+  const handleChange = (e) => {
+    setFormData({ ...formData, [e.target.name]: e.target.value });
+  };
+
   const handleSubmit = (e) => {
     e.preventDefault();
-    alert('Thank you! Your message has been submitted.');
-    // You can integrate form submission logic here.
+    console.log("Form submitted:", formData);
+    alert("Message sent successfully!");
+    setFormData({ name: "", email: "", message: "" });
   };
 
   return (
     <section className="contact-section">
-      <div className="contact-header">
-        <h2>Let's Plan Your Next Campaign</h2>
-        <p>
-          Ready to take your BTL marketing to the next level? Get in touch with our team for a customized proposal.
+      <div className="contact-wrapper">
+        <h2 className="contact-title">Get in Touch</h2>
+        <p className="contact-subtext">
+          Have a question or need support? Reach out — we’re here to help.
         </p>
-      </div>
-      <div className="contact-main">
-        <form className="contact-form" onSubmit={handleSubmit}>
-          <label>
-            Name
-            <input type="text" name="name" required />
-          </label>
-          <label>
-            Email
-            <input type="email" name="email" required />
-          </label>
-          <label>
-            Phone
-            <input type="tel" name="phone" />
-          </label>
-          <label>
-            Message
+
+        <div className="contact-content">
+          {/* Contact Form */}
+          <form className="contact-form" onSubmit={handleSubmit}>
+            <input
+              type="text"
+              name="name"
+              placeholder="Your Name"
+              value={formData.name}
+              onChange={handleChange}
+              required
+            />
+            <input
+              type="email"
+              name="email"
+              placeholder="Your Email"
+              value={formData.email}
+              onChange={handleChange}
+              required
+            />
             <textarea
               name="message"
+              placeholder="Your Message"
+              rows="6"
+              value={formData.message}
+              onChange={handleChange}
               required
-              placeholder="Tell us about your campaign requirements..."
-            />
-          </label>
-          <button type="submit">Send Message</button>
-        </form>
+            ></textarea>
+            <button type="submit" className="contact-button">Send Message</button>
+          </form>
 
-        <div className="contact-info-outer">
-          <div className="contact-info-card">
-            <h3>Get in Touch</h3>
-            <div className="info-line">
-              <span className="info-icon">📍</span>
-              <div>
-                <span className="info-label">Address</span>
-                <div>
-                  338, Apurva Estate, Marol,<br />
-                  Andheri (E), Mumbai, India
-                </div>
-              </div>
+          {/* Contact Info */}
+          <div className="contact-details">
+            <h3>Contact Information</h3>
+            <div className="detail-item">
+              <strong>Office Address:</strong>
+              <p>Spenta Vision Pvt. Ltd.</p>
+              <p>123 Business Avenue, Sector 45</p>
+              <p>Mumbai, Maharashtra, India</p>
             </div>
-            <div className="info-line">
-              <span className="info-icon">✉️</span>
-              <div>
-                <span className="info-label">Email</span>
-                <div>info@spentavision.com</div>
-              </div>
+
+            <div className="detail-item">
+              <strong>Phone (Sales):</strong>
+              <p><a href="tel:+919876543210">+91 98765 43210</a></p>
             </div>
-            <div className="info-line">
-              <span className="info-icon">📞</span>
-              <div>
-                <span className="info-label">Phone</span>
-                <div>+91-9930398630</div>
-              </div>
+
+            <div className="detail-item">
+              <strong>Phone (Support):</strong>
+              <p><a href="tel:+919123456789">+91 91234 56789</a></p>
             </div>
-            <div className="business-hours-card">
-              <div className="info-label" style={{ marginBottom: '8px' }}>
-                Business Hours
-              </div>
-              <div className="hours-row">
-                <span>Monday - Friday:</span>
-                <span>9:00 AM - 6:00 PM</span>
-              </div>
-              <div className="hours-row">
-                <span>Saturday:</span>
-                <span>9:00 AM - 2:00 PM</span>
-              </div>
-              <div className="hours-row">
-                <span>Sunday:</span>
-                <span>Closed</span>
-              </div>
+
+            <div className="detail-item">
+              <strong>Email:</strong>
+              <p><a href="mailto:contact@spenta-vision.com">contact@spenta-vision.com</a></p>
             </div>
           </div>
         </div>

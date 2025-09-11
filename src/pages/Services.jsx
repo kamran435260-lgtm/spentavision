@@ -2,10 +2,12 @@ import "./Services.css";
 import manpower from '../assets/manpower.png'
 import tech from '../assets/tech.png'
 import marketing from '../assets/marketing.png'
+import { Why } from "../components/UI/Why";
 
 
 export const Services = () => {
   return (
+    <>
     <section className="services-section">
       <h2 className="services-title">Solutions We Provide</h2>
 
@@ -55,56 +57,7 @@ export const Services = () => {
         </div>
       </div>
     </section>
+    </>
   );
+
 };
-
-
-
-
-
-
-
-
-// const service = [
-//   {
-//     title: "Manpower Outsourcing",
-//     description:
-//       "We provide skilled blue-collar staffing, payroll contract staffing, and permanent recruitment tailored to your industry needs. Our field-managed services ensure seamless workforce deployment and training.",
-//   },
-//   {
-//     title: "Technology Services (SaaS)",
-//     description:
-//       "Specialized programs for residential welfare associations and society-level promotional activities.",
-//   },
-//   {
-//     title: "Promoter & Field Staffing",
-//     description:
-//       "Our SaaS platform enables real-time field force automation, geo-tagged attendance tracking, and advanced analytics — helping you make data-driven decisions on the go.",
-//   },
-//   {
-//     title: "Trade Marketing Solutions",
-//     description:
-//       "From retail audits to loyalty programs, we help brands activate markets through visual merchandising, customer engagement, and performance-focused marketing campaigns.",
-//   }
-
-// export const Services = () => {
-//   return (
-//     <section className="services-section">
-//       <div className="services-header">
-//         <h2>Our Services</h2>
-//         <p>
-//           Comprehensive BTL marketing solutions designed to maximize your brand's impact and reach across India.
-//         </p>
-//       </div>
-//       <div className="services-grid">
-//         {service.map((service, index) => (
-//           <div className="service-card" key={index}>
-//             <h3>{service.title}</h3>
-//             <p>{service.description}</p>
-//           </div>
-//         ))}
-//       </div>
-//     </section>
-//   );
-// };
-

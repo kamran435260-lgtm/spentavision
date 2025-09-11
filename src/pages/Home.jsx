@@ -9,11 +9,9 @@ import { Why } from '../components/UI/Why'; // ✅ Correct
 
 export const Home = () =>{
     return     <>
-        <Hero/>
-        <Services/>
+        <Hero/>    
         <Why/>    
-        {/* <Carousel/> */}
-        <SpentaGroupGrid/>
+        <Services/>
         <Industry/>
         <ClientCarousel/>
         <Contact/>
